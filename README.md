@@ -1,7 +1,7 @@
 # MathModel-From-0-To-Inf
 Public
 
-# 交流学习 邮箱 suzhangs@outlook.com
+欢迎通过 [Issues](https://github.com/SuZhangs/MathModel-From-0-To-Inf/issues) 交流学习。
 1
 0
 0
